@@ -1,0 +1,18 @@
+{
+  "name": "pawagold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pawagold membership website and account system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
