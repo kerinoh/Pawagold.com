@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pawagold
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    disk:
+      name: pawagold-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1

@@ -13,6 +13,8 @@ Open `http://localhost:3000`.
 
 Accounts are stored locally in `data/accounts.json`. Passwords use salted `scrypt` hashes. Sessions are stored in `data/sessions.json` and expire after seven days.
 
-## Deploy
+## Deploy to Render
 
-Set `PORT` if your host requires it. Deploy the repository to a Node-compatible host such as Render, Railway, or Fly.io. GitHub Pages can host only the static homepage; it cannot run account sign-up or sign-in.
+Use the [Render deployment link](https://render.com/deploy?repo=https://github.com/kerinoh/Pawagold.com). Render reads `render.yaml` to create the Node service and a persistent disk for account and session data. The configured Starter service and persistent disk are paid resources; review Render's current pricing before confirming creation.
+
+GitHub Pages can host only the static homepage; it cannot run account sign-up or sign-in.
